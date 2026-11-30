@@ -1,0 +1,124 @@
+# Design: Design fsm_design already active.
+# DESIGN: Default Design Language: VERILOG
+# DESIGN: Default BDE Language: VERILOG
+# DESIGN: Flow Manager: Not Defined
+alog -O2 -sve -msg 5 -sv2k12 -work fsm_design $dsn/src/control_unit.v $dsn/src/mealy_101.v $dsn/src/moore_101.v $dsn/src/tb_control_unit.v $dsn/src/tb_detectores.v
+# Pass 1. Scanning modules hierarchy.
+# Pass 2. Processing instantiations.
+# Pass 3. Processing behavioral statements.
+# Running Optimizer.
+# ELB/DAG code generating.
+# Unit top modules: tb_control_unit tb_detectores.
+# $root top modules: tb_control_unit tb_detectores.
+# Compile success 0 Errors 0 Warnings  Analysis time: 0[s].
+# Warning: ALOG: The source is compiled without the -dbg switch. Line breakpoints and assertion debug will not be available.
+# done
+# ELBREAD: Elaboration process.
+# ELBREAD: Warning: Module 'mealy_101' does not have a `timescale directive, but previous modules do.
+# ELBREAD: Warning: Module 'moore_101' does not have a `timescale directive, but previous modules do.
+# ELBREAD: Elaboration time 0.0 [s].
+asim -O5 +access +r +m+tb_detectores tb_detectores
+# ELBREAD: Elaboration process.
+# ELBREAD: Warning: Module 'mealy_101' does not have a `timescale directive, but previous modules do.
+# ELBREAD: Warning: Module 'moore_101' does not have a `timescale directive, but previous modules do.
+# ELBREAD: Elaboration time 0.0 [s].
+# VSIM: Stack memory: 32MB
+# VSIM: Retval memory: 32MB
+# 
+# KERNEL: Main thread initiated.
+# KERNEL: Kernel process initialization phase.
+# ELAB2: Elaboration final pass...
+# ELAB2: Create instances ...
+# KERNEL: Time resolution set to 1ps.
+# ELAB2: Create instances complete.
+# SLP: Started
+# SLP: Elaboration phase ...
+# SLP: Elaboration phase ... done : 0.0 [s]
+# SLP: Generation phase ...
+# SLP: Generation phase ... done : 0.4 [s]
+# SLP: Finished : 0.4 [s]
+# SLP: 0 primitives and 7 (100.00%) other processes in SLP
+# SLP: 19 (100.00%) signals in SLP and 0 interface signals
+# ELAB2: Elaboration final pass complete - time: 0.5 [s].
+# KERNEL: SLP loading done - time: 0.6 [s].
+# KERNEL: Warning: You are using the Active-HDL EDU Edition. The performance of simulation is running at a reduced rate.
+# KERNEL: Warning: Contact Aldec for available upgrade options - sales@aldec.com.
+# KERNEL: SLP simulation initialization done - time: 0.0 [s].
+# KERNEL: Kernel process initialization done.
+# Allocation: Simulator allocated 576 kB (elbread=427 elab2=15 kernel=134 sdf=0)
+# KERNEL: ASDB file was created in location c:\My_Designs\Practica5_FSM\fsm_design\src\wave.asdb
+#  2:28 PM, Monday, November 30, 2026
+#  Simulation has been initialized
+wave clk rst input_bit out_mealy out_m[string repeat o 2]re
+# Error: invalid command name string
+wave -radix decimal u_mealy/cu[string repeat r 2]ent_state
+# Error: invalid command name string
+wave -radix decimal u_m[string repeat o 2]re/cu[string repeat r 2]ent_state
+# Error: invalid command name string
+wave clk rst input_bit out_m*
+# 3 object(s) traced.
+# Waveform file 'untitled.awc' connected to 'c:/My_Designs/Practica5_FSM/fsm_design/src/wave.asdb'.
+# 2 object(s) traced.
+wave -radix decimal u_mealy/cu*ent_state
+# KERNEL: Warning: KERNEL_0085 "/tb_detectores/u_mealy/current_state" does not have read access. Use switch +access +r for this region.
+# 0 object(s) traced.
+# Warning: WAVEFORM: Object matching /tb_detectores/u_mealy/cu*ent_state not found in c:/My_Designs/Practica5_FSM/fsm_design/src/wave.asdb.
+wave -radix decimal u_mo*e/cu*ent_state
+# 0 object(s) traced.
+# Warning: WAVEFORM: Object matching /tb_detectores/u_mo*e/cu*ent_state not found in c:/My_Designs/Practica5_FSM/fsm_design/src/wave.asdb.
+wave -radix decimal /tb_detectores/u_mealy/cu*
+# KERNEL: Warning: KERNEL_0085 "/tb_detectores/u_mealy/current_state" does not have read access. Use switch +access +r for this region.
+# 0 object(s) traced.
+# Warning: WAVEFORM: Object matching /tb_detectores/u_mealy/cu* not found in c:/My_Designs/Practica5_FSM/fsm_design/src/wave.asdb.
+endsim
+# VSIM: Simulation has finished.
+asim -O5 +accr +access +r tb_detectores
+# ELBREAD: Elaboration process.
+# ELBREAD: Warning: Module 'mealy_101' does not have a `timescale directive, but previous modules do.
+# ELBREAD: Warning: Module 'moore_101' does not have a `timescale directive, but previous modules do.
+# ELBREAD: Elaboration time 0.0 [s].
+# VSIM: Stack memory: 32MB
+# VSIM: Retval memory: 32MB
+# 
+# KERNEL: Main thread initiated.
+# KERNEL: Kernel process initialization phase.
+# ELAB2: Elaboration final pass...
+# ELAB2: Create instances ...
+# KERNEL: Time resolution set to 1ps.
+# ELAB2: Create instances complete.
+# SLP: Started
+# SLP: Elaboration phase ...
+# SLP: Elaboration phase ... done : 0.0 [s]
+# SLP: Generation phase ...
+# SLP: Generation phase ... done : 0.4 [s]
+# SLP: Finished : 0.4 [s]
+# SLP: 0 primitives and 7 (100.00%) other processes in SLP
+# SLP: 19 (100.00%) signals in SLP and 0 interface signals
+# ELAB2: Elaboration final pass complete - time: 0.5 [s].
+# KERNEL: SLP loading done - time: 0.6 [s].
+# KERNEL: Warning: You are using the Active-HDL EDU Edition. The performance of simulation is running at a reduced rate.
+# KERNEL: Warning: Contact Aldec for available upgrade options - sales@aldec.com.
+# KERNEL: SLP simulation initialization done - time: 0.0 [s].
+# KERNEL: Kernel process initialization done.
+# Allocation: Simulator allocated 576 kB (elbread=427 elab2=15 kernel=134 sdf=0)
+# KERNEL: ASDB file was created in location c:\My_Designs\Practica5_FSM\fsm_design\src\wave.asdb
+#  2:29 PM, Monday, November 30, 2026
+#  Simulation has been initialized
+# Waveform file 'untitled.awc' connected to 'c:/My_Designs/Practica5_FSM/fsm_design/src/wave.asdb'.
+
+wave -radix decimal u_mo*/cu*
+# 0 object(s) traced.
+# Warning: WAVEFORM: Object matching /tb_detectores/u_mo*/cu* not found in c:/My_Designs/Practica5_FSM/fsm_design/src/wave.asdb.
+wave clk rst input_bit out_m*
+# 3 object(s) traced.
+# 2 object(s) traced.
+wave -radix decimal u_mealy/cu*
+# 1 object(s) traced.
+set o o; wave -radix decimal u_m${o}${o}re/cu*
+# 1 object(s) traced.
+run
+# RUNTIME: Info: RUNTIME_0070 tb_detectores.v (26): $stop called.
+# KERNEL: Time: 440 ns,  Iteration: 0,  Instance: /tb_detectores,  Process: @INITIAL#16_2@.
+# KERNEL: Stopped at time 440 ns + 0.
+endsim
+# VSIM: Simulation has finished.

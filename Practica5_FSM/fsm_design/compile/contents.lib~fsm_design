@@ -1,0 +1,13 @@
+1
+~M 0 "" 0 $root
+~A 1 "" 0 $root
+~M 1 "../src/control_unit.v" 1 control_unit
+~A 1 "../src/control_unit.v" 1 control_unit
+~M 1 "../src/mealy_101.v" 1 mealy_101
+~A 1 "../src/mealy_101.v" 1 mealy_101
+~M 1 "../src/moore_101.v" 1 moore_101
+~A 1 "../src/moore_101.v" 1 moore_101
+~M 3 "../src/tb_control_unit.v" 2 tb_control_unit
+~A 1 "../src/tb_control_unit.v" 2 tb_control_unit
+~M 3 "../src/tb_detectores.v" 2 tb_detectores
+~A 1 "../src/tb_detectores.v" 2 tb_detectores

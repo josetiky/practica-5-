@@ -1,0 +1,5 @@
+.\src\control_unit.v
+.\src\mealy_101.v
+.\src\moore_101.v
+.\src\tb_control_unit.v
+.\src\tb_detectores.v
